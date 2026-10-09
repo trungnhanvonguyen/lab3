@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <meta name="description" content="Demonstrates some basic HTML form elements" />
+  <meta name="keywords" content="HTML, Form, tags" />
+  <meta name="author" content="A Lecturer"  />
+  <title>HTML Form Example</title>
+</head>
+<body>
+
+<a href="https://www.swinburne.edu.au/">
+    <img src="image\logo.png" alt="CWA Help Desk Logo">
+</a>
+
+<h1>CWA Help Desk Appointment</h1>
+<p>The Help Desk is located in ATC620. Open 10:30 to 19:00 Monday to Friday </p>
+<p>Check Blackboard for when CWA tutors will be there.</p>
+<form method="post" action="http://mercury.swin.edu.au/it000000/formtest.php">
+	<!--Note we have to use a special escape character to print an apostrophe on the Web page -->
+
+<fieldset>
+    <legend>Student Detail</legend>
+    <p> <input type="text" id="student_id" name="student_id" placeholder="Student ID" required="required"/> </p>
+    <p><input type="text" id="given_name" name="given_name" placeholder="Given Name" required="required"/> <input type="text" id="family_name" name="family_name" placeholder="Family Name" required="required"/> </p>
+
+</fieldset>
+
+<fieldset>
+			<legend>Your unit</legend>
+			<p><input type="radio" id="COS10011" name="unit" value="COS10011"/> <label for="COS10011">COS10011</label><input type="radio" id="COS60004" name="unit" value="COS60004"/> <label for="COS60004">COS60004</label><input type="radio" id="COS60007" name="unit" value="COS60007"/> <label for="COS60007">COS60007</label></p>
+            <label for="Tutor">Your tutor:</label>
+            <select id="Tutor" name="tutor">
+                <option value="T01">David Beckham</option>
+                <option value="T02">Paul Scholes</option>
+                <option value="T03">Wayne Rooney</option>
+            </select>
+</fieldset>
+
+	<fieldset>
+		<legend>Issue</legend>
+        <input type="checkbox" id="HTML" name="HTML" value="HTML" checked="checked" />
+        <label for="HTML">HTML</label><br />
+        <input type="checkbox" id="CSS" name="issues[]" value="CSS" />
+        <label for="CSS">CSS</label><br />
+        <input type="checkbox" id="JavaScript" name="issues[]" value="JavaScript" />
+        <label for="JavaScript">JavaScript</label>
+        <input type="checkbox" id="PHP" name="issues[]" value="PHP" />
+        <label for="PHP">PHP</label>
+        <input type="checkbox" id="MySQL" name="issues[]" value="MySQL" />
+        <label for="MySQL">MySQL</label>
+
+        <p>
+                <label for="description">Description of Issue</label><br>
+                <textarea id="description" name="description" rows="4" cols="40" placeholder="Write description of your problem here..."></textarea>
+            </p>
+
+        <fieldset>
+            <legend>Preferred Date / Time</legend>
+
+            <p>
+                <label for="date">Date</label>
+                <input type="text" id="date" name="date" placeholder="dd/mm/yyyy" pattern="\d{2}/\d{2}/\d{4}">
+            </p>
+
+            <p>
+                <label for="time">Time</label>
+                <input type="text" id="time" name="time" placeholder="00:00" pattern="([01]?[0-9]|2[0-3]):[0-5][0-9]">
+            </p>
+        </fieldset>
+	</fieldset>
+	  
+	<input type= "submit" value="Register"/>
+	<input type= "reset" value="Reset Form"/>
+
+</body>
+</html>
